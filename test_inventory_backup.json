@@ -1,0 +1,27 @@
+{
+    "MS sheet": {
+      "stock": 100,
+      "unit": "sheet",
+      "min_stock": 20
+    },
+    "Scaffold pipe": {
+      "stock": 50,
+      "unit": "pipe",
+      "min_stock": 10
+    },
+    "Welding rod": {
+      "stock": 30,
+      "unit": "pack",
+      "min_stock": 5
+    },
+    "Bolt and nut": {
+      "stock": 500,
+      "unit": "piece",
+      "min_stock": 100
+    },
+    "Scaffold clamp": {
+      "stock": 80,
+      "unit": "piece",
+      "min_stock": 15
+    }
+  }
